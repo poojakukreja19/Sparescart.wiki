@@ -8,5 +8,5 @@
 
 5.create service that controller will invoke
 
-6. dao implementation of object product .Methods of DAOimpl will be invoked by service
+6.dao implementation of object product .Methods of DAOimpl will be invoked by service
 
