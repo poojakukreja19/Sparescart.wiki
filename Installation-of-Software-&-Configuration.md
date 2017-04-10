@@ -1,24 +1,11 @@
+**Install and configure Softwares**
 
+   1.Install Eclipse Mars
+   2.Install Apache Tomcat and add to eclipse
+   3.Download Maven, unjip and attach to eclipse
+   4.Download h2 and install
 
-Install and configure Softwares
-
-    Install Eclipse Mars
-    Install Apache Tomcat and add to eclipse
-    Download Maven, unjip and attach to eclipse
-    Download h2 and install
-
-Details of above
-
-    1. 
-
-Install and configure Softwares
-
-    Install Eclipse Mars
-    Install Apache Tomcat and add to eclipse
-    Download Maven, unjip and attach to eclipse
-    Download h2 and install
-
-Details of above
+**Details of above**
 
     1. download eclipse mars according to your 32/64 bit OS amd unzip it Make a short of eclipse icon of eclipse application in unzipped folder.
 
